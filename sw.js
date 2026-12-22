@@ -1,5 +1,5 @@
 /* TESTLY — English — service worker (app shell) */
-const CACHE = 'testly-1.4.7-1';
+const CACHE = 'testly-1.4.7-2';
 const SHELL = ['./', './index.html', './manifest.json',
  './icon-192.png', './icon-512.png', './icon-maskable-512.png',
  './apple-touch-icon-180.png'];
